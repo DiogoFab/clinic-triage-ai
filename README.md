@@ -9,7 +9,7 @@ Clinics and businesses receive dozens of unstructured messages daily, causing de
 
 ## 🚀 Features
 - **Structured Data Ingestion:** Automatic import of customer leads and messages from `.csv` files.
-- **Intelligent Classification (LLM):** Uses `gemini-2.5-flash-lite` with structured JSON output to categorize each message (`Agendamento`, `Dúvida/Preço`, `Cancelamento`, `Outros`).
+- **Intelligent Classification (LLM):** Uses `gemini-3.6-flash-lite` with structured JSON output to categorize each message (`Agendamento`, `Dúvida/Preço`, `Cancelamento`, `Outros`).
 - **Priority Detection:** Automatic identification of critical/urgent cases (`ALTA` vs `NORMAL`).
 - **Personalized Replies:** Generates polite, context-aware responses tailored to each customer's name and request.
 - **Reporting & Timestamps:** Exports enriched data with processing timestamps into `relatorio_atendimentos.csv`.
@@ -63,7 +63,7 @@ Empresas e clínicas recebem dezenas de mensagens desorganizadas diariamente, o 
 
 ## 🚀 Funcionalidades
 - **Leitura Estruturada:** Importação automática de leads e mensagens a partir de arquivos `.csv`.
-- **Classificação Inteligente (LLM):** Uso do modelo `gemini-2.5-flash-lite` com saída estruturada em JSON para categorizar cada mensagem (`Agendamento`, `Dúvida/Preço`, `Cancelamento`, `Outros`).
+- **Classificação Inteligente (LLM):** Uso do modelo `gemini-3.6-flash-lite` com saída estruturada em JSON para categorizar cada mensagem (`Agendamento`, `Dúvida/Preço`, `Cancelamento`, `Outros`).
 - **Regra de Priorização:** Detecção automática de casos críticos (`ALTA` vs `NORMAL`).
 - **Respostas Personalizadas:** Geração de mensagens humanizadas adaptadas ao nome e contexto de cada cliente.
 - **Relatório e Logs:** Exportação dos dados enriquecidos com data e hora de processamento (`relatorio_atendimentos.csv`).
